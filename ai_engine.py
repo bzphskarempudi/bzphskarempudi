@@ -1,6 +1,6 @@
 import requests
 
-MODEL = "gemini-2.0-flash"
+MODEL = "gemini-3.8-flash"
 
 def generate_answer(question: str, api_key: str, search_context: str = "", history=None) -> str:
     history = history or []
